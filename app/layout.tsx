@@ -39,8 +39,8 @@ export default function RootLayout({
           <header className="p-4 border-b">
             <SignedOut>
               <div className="flex gap-4">
-                <SignInButton />
-                <SignUpButton />
+                <SignInButton mode="modal" />
+                <SignUpButton mode="modal" />
               </div>
             </SignedOut>
             <SignedIn>
