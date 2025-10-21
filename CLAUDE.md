@@ -2,6 +2,24 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## ⚠️ CRITICAL: Documentation-First Development
+
+**BEFORE generating ANY code, you MUST first consult the relevant documentation in the `/docs` directory.**
+
+The `/docs` directory contains critical coding standards and guidelines that must be followed for all code generation:
+
+- **UI Development**: See `/docs/ui.md` for mandatory UI component standards (shadcn/ui only, date formatting rules)
+- **[Future docs]**: Additional standards will be documented here as the project grows
+
+### Workflow for Code Generation:
+
+1. **READ** the relevant documentation file(s) in `/docs` for the feature you're working on
+2. **UNDERSTAND** and internalize the standards and requirements
+3. **GENERATE** code that strictly adheres to those standards
+4. **VERIFY** your code follows all documented guidelines before presenting it
+
+**Failure to follow documentation standards will result in code that must be rewritten.**
+
 ## Project Overview
 
 This is a Next.js 15 application with TypeScript, designed as a lifting diary course project. The project uses the App Router architecture and is built with modern tooling including Turbopack for faster development builds.
